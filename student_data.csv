@@ -1,0 +1,9 @@
+study_hours,attendance,previous_marks,sleep_hours,gender,study_environment,result
+2,60,40,6,Male,Bad,Fail
+3,65,45,5,Female,Bad,Fail
+4,70,50,7,Male,Bad,Fail
+5,75,55,6,Female,Good,Pass
+6,80,65,8,Male,Good,Pass
+7,85,70,7,Female,Good,Pass
+8,90,80,8,Male,Good,Pass
+9,95,90,9,Female,Good,Pass

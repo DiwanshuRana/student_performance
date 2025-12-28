@@ -1,0 +1,47 @@
+[
+    {
+        "study_hours": 4.0,
+        "attendance": 70.0,
+        "previous_marks": 45.0,
+        "sleep_hours": 6.0,
+        "gender": "Male",
+        "study_environment": "Good",
+        "prediction": "Fail"
+    },
+    {
+        "study_hours": 4.0,
+        "attendance": 60.0,
+        "previous_marks": 50.0,
+        "sleep_hours": 4.0,
+        "gender": "Male",
+        "study_environment": "Good",
+        "prediction": "Fail"
+    },
+    {
+        "study_hours": 8.0,
+        "attendance": 56.0,
+        "previous_marks": 86.0,
+        "sleep_hours": 5.0,
+        "gender": "Female",
+        "study_environment": "Good",
+        "prediction": "Pass"
+    },
+    {
+        "study_hours": 1.0,
+        "attendance": 40.0,
+        "previous_marks": 80.0,
+        "sleep_hours": 12.0,
+        "gender": "Female",
+        "study_environment": "Good",
+        "prediction": "Fail"
+    },
+    {
+        "study_hours": 12.0,
+        "attendance": 40.0,
+        "previous_marks": 38.0,
+        "sleep_hours": 2.0,
+        "gender": "Male",
+        "study_environment": "Good",
+        "prediction": "Fail"
+    }
+]

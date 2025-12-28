@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT PREDICTION MODEL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h2>STUDENT PREDICTION MODEL</h2>
+        <form action="/predict" method="post">
+
+            <div class="input-icon">
+                <i class="fas fa-book"></i>
+                <input type="number" name="study_hours" placeholder="Study Hours" required>
+            </div>
+
+            <div class="input-icon">
+                <i class="fas fa-user-check"></i>
+                <input type="number" name="attendance" placeholder="Attendance (%)" required>
+            </div>
+
+            <div class="input-icon">
+                <i class="fas fa-graduation-cap"></i>
+                <input type="number" name="previous_marks" placeholder="Previous Marks /100" required>
+            </div>
+         <div class="input-icon" style="margin-bottom: 20px;"> <i class="fas fa-bed"></i>
+    <input type="number" name="sleep_hours" placeholder="Sleep Hours" step="0.1" required>
+</div>
+
+<div class="input-icon" style="margin-bottom: 20px;"> <select name="gender" required>
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+</div>
+<div class="input-icon" style="margin-bottom: 20px;">
+    <select name="study_environment" required>
+        <option value="">Study Environment</option>
+        <option value="Good">Good</option>
+        <option value="Bad">Bad</option>
+    </select>
+</div>
+
+
+            
+
+            <button type="submit"><i class="fas fa-chart-line"></i> Predict</button>
+        </form>
+    </div>
+</body>
+</html>

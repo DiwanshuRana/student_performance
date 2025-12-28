@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Prediction Result</h2>
+
+        <p><strong>Study Hours:</strong> {{ study_hours }}</p>
+        <p><strong>Attendance (%):</strong> {{ attendance }}</p>
+        <p><strong>Previous Marks:</strong> {{ previous_marks }}</p>
+        <p><strong>Gender:</strong> {{ gender }}</p>
+        <p><strong>Sleep Hours:</strong> {{ sleep_hours }}</p>
+        <p><strong>Study Environment:</strong> {{ study_environment }}</p>
+
+        <h3>Prediction: <span>{{ prediction }}</span></h3>
+
+        <a href="/">Predict Another</a>
+    </div>
+</body>
+</html>

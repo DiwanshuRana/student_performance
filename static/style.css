@@ -1,0 +1,147 @@
+/* ===== Global Reset ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ===== Container Card ===== */
+.container {
+    background-color: #d2ebf2;
+    width: 100%;
+    max-width: 400px;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    transition: all 0.4s ease;
+}
+
+.container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== Typography ===== */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 35px;
+    font-size: 28px;
+    letter-spacing: -0.5px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    display: block;
+    margin-bottom: 8px;
+    margin-left: 5px;
+}
+
+/* ===== Input with Icons ===== */
+.input-icon {
+    position: relative;
+}
+
+.input-icon i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0a0a0;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.input-icon input {
+    width: 100%;
+    padding: 14px 15px 14px 45px;
+    border-radius: 12px;
+    border: 2px solid #eee;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-icon input:focus {
+    border-color: #764ba2;
+    background: #f9f9ff;
+}
+
+.input-icon input:focus + i {
+    color: #764ba2;
+}
+
+/* ===== Button Styling ===== */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 10px 20px rgba(118, 75, 162, 0.3);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 25px rgba(118, 75, 162, 0.4);
+    opacity: 0.95;
+}
+
+button i {
+    margin-right: 8px;
+}
+
+/* ===== Links & Footer ===== */
+.footer-links {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.footer-links p {
+    font-size: 14px;
+    color: #777;
+    margin-top: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: #667eea;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 40px 25px;
+    }
+}
